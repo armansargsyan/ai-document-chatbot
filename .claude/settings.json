@@ -9,7 +9,6 @@
       "Bash(git diff*)",
       "Bash(gh *)"
     ],
-    "ask": ["Bash(gh pr merge*)", "Bash(gh release *)", "Bash(gh secret *)"],
     "deny": [
       "Bash(npm publish*)",
       "Bash(gh repo delete*)",
@@ -19,7 +18,8 @@
       "Read(./**/*.pem)",
       "Read(./**/service-account*.json)",
       "Read(./**/firebase-adminsdk*.json)"
-    ]
+    ],
+    "ask": ["Bash(gh pr merge*)", "Bash(gh release *)", "Bash(gh secret *)"]
   },
   "enabledMcpjsonServers": [
     "angular-cli",
@@ -42,5 +42,9 @@
         ]
       }
     ]
+  },
+  "enabledPlugins": {
+    "frontend-design@anthropic-plugin-directory": true,
+    "ui-ux-pro-max@ui-ux-pro-max-skill": true
   }
 }
